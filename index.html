@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image Slider</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <style>
+        #Slider::-webkit-scrollbar {
+            height: 10px;
+            width: 1px;
+            border-radius: 15px;
+        }
+    
+        #Slider::-webkit-scrollbar-track {
+            box-shadow: inset 0 0 6px rgba(228, 11, 11, 0.3);
+            background-color: rgba(243, 243, 243, 0.452);
+            border-radius: 15px;
+        }
+    
+        #Slider::-webkit-scrollbar-thumb {
+            background-color: var(--color-primary);
+            background-color: purple;
+            width: 10px !important;
+            border-radius: 15px;
+        }
+    </style>
+    
+</head>
+<body class="flex flex-col items-center justify-center h-screen bg-black p-0 m-0 w-[100%] h-[100vh]">
+
+    <h1 class="text-4xl font-extrabold text-white mb-6">IMAGE SLIDER</h1>
+
+    <div class="flex justify-center align-middle gap-[20px] items-center   flex-shrink-0 ">
+        <div><i class="fa-solid fa-arrow-left text-white text-[25px] font-extrabold cursor-pointer" id="left"></i></div>
+        <main class="w-[60%] overflow-x-hidden flex flex-col gap-[10px] ">
+            <div  id="Slider" class=" flex gap-[10px] overflow-x-auto m-auto w-[100%] p-[10px]">
+                <div class="product p-[5px] border-black flex flex-col justify-center bg-white rounded-[10px] flex-shrink-0 hover:scale-[1.01] cursor-pointer">
+                    <div>
+                        <img src="./assests/image 1.jpeg" alt="">
+                    </div>
+                    <div id="product-price-div" class="flex flex-col justify-center p-[20px] text-center gap-[10px]">
+                        <h2 class="text-[30px] font-extrabold ">Product 1</h2>
+                        <div class="text-[16px] flex gap-[5px] text-center justify-center">
+                            <h4 class="text-[red] font-underline">$39.99</h4>
+                            <h4 class="text-black ">$35.99</h4>
+                        </div>
+                        <button class="bg-[orange] cursor-pointer p-[10px_20px] text-center text-[20px] font-bold rounded-[5px] hover:bg-[pink]">Add To Cart</button>
+                    </div>
+                </div>
+                <div class="product p-[5px] border-black flex flex-col justify-center bg-white rounded-[10px] flex-shrink-0 hover:scale-[1.01] cursor-pointer">
+                    <div>
+                        <img src="./assests/image 1.jpeg" alt="">
+                    </div>
+                    <div id="product-price-div" class="flex flex-col justify-center p-[20px] text-center gap-[10px]">
+                        <h2 class="text-[30px] font-extrabold ">Product 2</h2>
+                        <div class="text-[16px] flex gap-[5px] text-center justify-center">
+                            <h4 class="text-[red] font-underline">$39.99</h4>
+                            <h4 class="text-black ">$35.99</h4>
+                        </div>
+                        <button class="bg-[orange] cursor-pointer p-[10px_20px] text-center text-[20px] font-bold rounded-[5px] hover:bg-[pink]">Add To Cart</button>
+                    </div>
+                </div>
+                <div class="product p-[5px] border-black flex flex-col justify-center bg-white rounded-[10px] flex-shrink-0 hover:scale-[1.01] cursor-pointer">
+                    <div>
+                        <img src="./assests/image 1.jpeg" alt="">
+                    </div>
+                    <div id="product-price-div" class="flex flex-col justify-center p-[20px] text-center gap-[10px]">
+                        <h2 class="text-[30px] font-extrabold ">Product 3</h2>
+                        <div class="text-[16px] flex gap-[5px] text-center justify-center">
+                            <h4 class="text-[red] font-underline">$39.99</h4>
+                            <h4 class="text-black ">$35.99</h4>
+                        </div>
+                        <button class="bg-[orange] cursor-pointer p-[10px_20px] text-center text-[20px] font-bold rounded-[5px] hover:bg-[pink]">Add To Cart</button>
+                    </div>
+                </div>
+                <div class="product p-[5px] border-black flex flex-col justify-center bg-white rounded-[10px] flex-shrink-0 hover:scale-[1.01] cursor-pointer">
+                    <div>
+                        <img src="./assests/image 1.jpeg" alt="">
+                    </div>
+                    <div id="product-price-div" class="flex flex-col justify-center p-[20px] text-center gap-[10px]">
+                        <h2 class="text-[30px] font-extrabold ">Product 4</h2>
+                        <div class="text-[16px] flex gap-[5px] text-center justify-center">
+                            <h4 class="text-[red] font-underline">$39.99</h4>
+                            <h4 class="text-black ">$35.99</h4>
+                        </div>
+                        <button class="bg-[orange] cursor-pointer p-[10px_20px] text-center text-[20px] font-bold rounded-[5px] hover:bg-[pink]">Add To Cart</button>
+                    </div>
+                </div>
+                <div class="product p-[5px] border-black flex flex-col justify-center bg-white rounded-[10px] flex-shrink-0 hover:scale-[1.01] cursor-pointer">
+                    <div>
+                        <img src="./assests/image 1.jpeg" alt="">
+                    </div>
+                    <div id="product-price-div" class="flex flex-col justify-center p-[20px] text-center gap-[10px]">
+                        <h2 class="text-[30px] font-extrabold ">Product 5</h2>
+                        <div class="text-[16px] flex gap-[5px] text-center justify-center">
+                            <h4 class="text-[red] font-underline">$39.99</h4>
+                            <h4 class="text-black ">$35.99</h4>
+                        </div>
+                        <button class="bg-[orange] cursor-pointer p-[10px_20px] text-center text-[20px] font-bold rounded-[5px] hover:bg-[pink]">Add To Cart</button>
+                    </div>
+                </div>
+                <div class="product p-[5px] border-black flex flex-col justify-center bg-white rounded-[10px] flex-shrink-0 hover:scale-[1.01] cursor-pointer">
+                    <div>
+                        <img src="./assests/image 1.jpeg" alt="">
+                    </div>
+                    <div id="product-price-div" class="flex flex-col justify-center p-[20px] text-center gap-[10px]">
+                        <h2 class="text-[30px] font-extrabold ">Product 6</h2>
+                        <div class="text-[16px] flex gap-[5px] text-center justify-center">
+                            <h4 class="text-[red] font-underline">$39.99</h4>
+                            <h4 class="text-black ">$35.99</h4>
+                        </div>
+                        <button class="bg-[orange] cursor-pointer p-[10px_20px] text-center text-[20px] font-bold rounded-[5px] hover:bg-[pink]">Add To Cart</button>
+                    </div>
+                </div>
+                <div class="product p-[5px] border-black flex flex-col justify-center bg-white rounded-[10px] flex-shrink-0 hover:scale-[1.01] cursor-pointer">
+                    <div>
+                        <img src="./assests/image 1.jpeg" alt="">
+                    </div>
+                    <div id="product-price-div" class="flex flex-col justify-center p-[20px] text-center gap-[10px]">
+                        <h2 class="text-[30px] font-extrabold ">Product 7</h2>
+                        <div class="text-[16px] flex gap-[5px] text-center justify-center">
+                            <h4 class="text-[red] font-underline">$39.99</h4>
+                            <h4 class="text-black ">$35.99</h4>
+                        </div>
+                        <button class="bg-[orange] cursor-pointer p-[10px_20px] text-center text-[20px] font-bold rounded-[5px] hover:bg-[pink]">Add To Cart</button>
+                    </div>
+                </div>
+                <div class="product p-[5px] border-black flex flex-col justify-center bg-white rounded-[10px] flex-shrink-0 hover:scale-[1.01] cursor-pointer">
+                    <div>
+                        <img src="./assests/image 1.jpeg" alt="">
+                    </div>
+                    <div id="product-price-div" class="flex flex-col justify-center p-[20px] text-center gap-[10px]">
+                        <h2 class="text-[30px] font-extrabold ">Product 8</h2>
+                        <div class="text-[16px] flex gap-[5px] text-center justify-center">
+                            <h4 class="text-[red] font-underline">$39.99</h4>
+                            <h4 class="text-black ">$35.99</h4>
+                        </div>
+                        <button class="bg-[orange] cursor-pointer p-[10px_20px] text-center text-[20px] font-bold rounded-[5px] hover:bg-[pink]">Add To Cart</button>
+                    </div>
+                </div>
+                <div class="product p-[5px] border-black flex flex-col justify-center bg-white rounded-[10px] flex-shrink-0 hover:scale-[1.01] cursor-pointer">
+                    <div>
+                        <img src="./assests/image 1.jpeg" alt="">
+                    </div>
+                    <div id="product-price-div" class="flex flex-col justify-center p-[20px] text-center gap-[10px]">
+                        <h2 class="text-[30px] font-extrabold ">Product 9</h2>
+                        <div class="text-[16px] flex gap-[5px] text-center justify-center">
+                            <h4 class="text-[red] font-underline">$39.99</h4>
+                            <h4 class="text-black ">$35.99</h4>
+                        </div>
+                        <button class="bg-[orange] cursor-pointer p-[10px_20px] text-center text-[20px] font-bold rounded-[5px] hover:bg-[pink]">Add To Cart</button>
+                    </div>
+                </div>
+                <div class="product p-[5px] border-black flex flex-col justify-center bg-white rounded-[10px] flex-shrink-0 hover:scale-[1.01] cursor-pointer">
+                    <div>
+                        <img src="./assests/image 1.jpeg" alt="">
+                    </div>
+                    <div id="product-price-div" class="flex flex-col justify-center p-[20px] text-center gap-[10px]">
+                        <h2 class="text-[30px] font-extrabold ">Product 10</h2>
+                        <div class="text-[16px] flex gap-[5px] text-center justify-center">
+                            <h4 class="text-[red] font-underline">$39.99</h4>
+                            <h4 class="text-black ">$35.99</h4>
+                        </div>
+                        <button class="bg-[orange] cursor-pointer p-[10px_20px] text-center text-[20px] font-bold rounded-[5px] hover:bg-[pink]">Add To Cart</button>
+                    </div>
+                </div>
+                
+            </div>
+        </main>
+        <div ><i class="fa-solid fa-arrow-right text-white text-[25px] font-extrabold cursor-pointer" id="right"></i></div>
+    </div>
+<script src="./script.js"></script>
+</body>
+</html>
+
+
+
+
